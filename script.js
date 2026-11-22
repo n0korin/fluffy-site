@@ -19,10 +19,10 @@ const PRODUCTS = [
 
         flavours: [
             "Lyche Mint",
-            "Peach Mango Watermelon",
+            "Mint",
             "Cherry Vanilla Cream",
             "Strawberry Watermelon",
-            "White Peach Jasmin"
+            "White Peach Jasmine"
         ]
     },
 
@@ -38,15 +38,15 @@ const PRODUCTS = [
         "Жидкость ELFLIQ 30мл / 5% с яркими вкусами.",
 
         flavours: [
-            "Fizzy Cherry",
+            "Very Menthol",
             "Blueberry Cherry Cranberry",
             "Cherry Sour Raspberry",
-            "Green Grape Rose",
-            "Jasmine Raspberry",
-            "Mr. Blue"
+            "Blue Razz Cherry",
+            "Strawberry Banana",
+            "Sour Watermelon Gummy"
         ]
     },
-
+    
     {
         id: "xros-cartridges",
 
