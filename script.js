@@ -3,69 +3,66 @@ const TELEGRAM_LINK = "https://t.me/Fluffy_Manager";
 const PRODUCT_PRICE = 15.99;
 
 
-
-
 const PRODUCTS = [
     {
-        id: "vozol",
+        id: "solana",
+        name: "Solana NEW",
+        price: 15.99,
+        image: "./images/solana.png",
+        description: "Жидкость Solana 30мл / 5% с насыщенными вкусами.",
+        flavours: [
+            "Pina Colada",
+            "Double Apple",
+            "Bubble Cherry",
+            "Strawberry Kiwi",
+            "Strawberry Gummy",
+            "Mixed Berry"
+        ]
+    },
 
+    {
+        id: "vozol",
         name: "Vozol",
         price: 15.99,
-
         image: "./images/vozol-Photoroom.png",
-
-        description:
-        "Жидкость Vozol 30мл / 5% с насыщенным вкусом.",
-
+        description: "Жидкость Vozol 30мл / 5% с насыщенным вкусом.",
         flavours: [
-            "Lyche Mint",
-            "Mint",
-            "Cherry Vanilla Cream",
-            "Strawberry Watermelon",
-            "White Peach Jasmine"
+            "Berry Peach",
+            "Mint Ice",
+            "Strawberry Kiwi",
+            "Love 777"
         ]
     },
 
     {
         id: "elfliq",
-
         name: "ELFLIQ",
         price: 15.99,
-
         image: "./images/elfliq-nic-salts-30ml-Photoroom.png",
-
-        description:
-        "Жидкость ELFLIQ 30мл / 5% с яркими вкусами.",
-
+        description: "Жидкость ELFLIQ 30мл / 5% с яркими вкусами.",
         flavours: [
-            "Very Menthol",
-            "Blueberry Cherry Cranberry",
-            "Cherry Sour Raspberry",
-            "Blue Razz Cherry",
-            "Strawberry Banana",
-            "Sour Watermelon Gummy"
+            "Fizzy Cherry",
+            "Jasmine Raspberry",
+            "Sour Watermelon Gummy",
+            "Green Grape Rosa",
+            "Sour Apple",
+            "Grape"
         ]
     },
-    
+
     {
         id: "xros-cartridges",
-
         name: "XROS",
-
-
         price: 4.99,
-
         image: "./images/xros-cartridges.webp",
-
-        description:
-        "Картриджи XROS 2мл / 6Ω. 1 шт. — 5€, 4 шт. — 16€.",
-
+        description: "Картриджи XROS 2мл / 6Ω. 1 шт. — 5€, 4 шт. — 16€.",
         flavours: [
             "6Ω"
         ]
     }
-
 ];
+
+
 
 
 
